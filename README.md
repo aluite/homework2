@@ -57,9 +57,15 @@ src/main/resources/sounds/gameover.wav
 src/test/java/...                                    проверки модели и записи результата
 ```
 
+
 ## 🎮 Screenshots
 
-\<p align="center">   \<i>A look inside the game — from the main menu to the final score.\</i> \</p>
+*Explore Tetris — from the main menu to the final score.*
 
-\<table>   \<tr>     \<td width="50%">       \<p align="center">\<b>🏠 Main Menu\</b>\</p>       \<img src="screenshots/main-menu.webp" width="100%" alt="Tetris Main Menu"/>     \</td>     \<td width="50%">       \<p align="center">\<b>🕹️ Gameplay\</b>\</p>       \<img src="screenshots/gameplay.webp" width="100%" alt="Tetris Gameplay"/>     \</td>   \</tr>   \<tr>     \<td width="50%">       \<p align="center">\<b>⏸️ Pause Screen\</b>\</p>       \<img src="screenshots/pause.webp" width="100%" alt="Tetris Pause"/>     \</td>     \<td width="50%">       \<p align="center">\<b>🏆 Game Over\</b>\</p>       \<img src="screenshots/game-over.webp" width="100%" alt="Tetris Game Over"/>     \</td>   \</tr> \</table>
+| 🏠 Main Menu | 🕹️ Gameplay |
+|:---:|:---:|
+| ![Main Menu](screenshots/main-menu.webp) | ![Gameplay](screenshots/gameplay.webp) |
+| ⏸️ Pause Screen | 🏆 Game Over |
+| ![Pause](screenshots/pause.webp) | ![Game Over](screenshots/game-over.webp) |
+
 
